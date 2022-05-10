@@ -1,0 +1,1 @@
+There's no wiki, because a bot guide doesn't need a guide
